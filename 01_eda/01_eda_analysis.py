@@ -1,5 +1,5 @@
 """
-Autor: Santiago Gil Gallego.
+Autores: Santiago Gil Gallego y Mauricio Morales Osorio
 Propósito: Realizar el análisis exploratorio de datos (EDA) inicial, 
            visualizando distribuciones y correlaciones para entender la calidad del dataset.
 """

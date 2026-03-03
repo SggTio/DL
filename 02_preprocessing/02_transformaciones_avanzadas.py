@@ -1,5 +1,5 @@
 """
-Autor: Santiago Gil Gallego
+Autores: Santiago Gil Gallego y Mauricio Morales Osorio
 Propósito: Implementar transformaciones avanzadas de datos (RobustScaler y PowerTransformer)
            para manejar valores atípicos y distribuciones no gaussianas. 
            Se utiliza una división 70/15/15 (Train/Val/Test) para una evaluación robusta.

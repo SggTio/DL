@@ -1,5 +1,5 @@
 """
-Autor: Santiago Gil Gallego
+Autores: Santiago Gil Gallego y Mauricio Morales Osorio
 Propósito: Limpiar el dataset, realizar ingeniería de variables, 
            codificar etiquetas y dividir los datos en conjuntos de entrenamiento, validación y prueba.
 """

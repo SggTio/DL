@@ -1,5 +1,5 @@
 """
-Autor: Santiago Gil Gallego
+Autores: Santiago Gil Gallego y Mauricio Morales Osorio
 Propósito: Ejecutar una rejilla de experimentos (3 arquitecturas x 3 métodos de escalado)
            para identificar la combinación óptima de preprocesamiento y diseño de red neuronal.
 """

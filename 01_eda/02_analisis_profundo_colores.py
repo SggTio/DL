@@ -1,5 +1,5 @@
 """
-Autor: Santiago Gil Gallego
+Autores: Santiago Gil Gallego y Mauricio Morales Osorio
 Propósito: Analizar en profundidad si los componentes RGB extraídos de los colores de Twitter
            tienen poder discriminativo entre los géneros (male, female, brand).
 """

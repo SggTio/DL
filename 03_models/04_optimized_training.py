@@ -1,5 +1,5 @@
 """
-Autor: Santiago Gil Gallego
+Autores: Santiago Gil Gallego y Mauricio Morales Osorio
 Propósito: Entrenar el modelo MLP optimizado, generar su matriz de confusión y comparar 
            su rendimiento con los modelos base en un gráfico de barras.
 """

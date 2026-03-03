@@ -1,5 +1,5 @@
 """
-Autor: Santiago Gil Gallego
+Autores: Santiago Gil Gallego y Mauricio Morales Osorio
 Propósito: Entrenar modelos base (Perceptrón y MLP simple) y generar sus matrices de confusión.
 """
 
