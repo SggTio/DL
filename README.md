@@ -75,3 +75,4 @@ Tras la ejecución, consulta la carpeta `reports/figures/` para ver:
 
 ## Autores
 *   **Santiago Gil Gallego** - *Estudiante de curso Aprendizaje Profundo*
+*   **Mauricio Morales Osorio** - *Estudiante de curso Aprendizaje Profundo*
