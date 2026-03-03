@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "twitter-gender-classification"
+version = "0.1.0"
+description = "Proyecto de clasificación de género en Twitter mediante Redes Neuronales Feedforward (FFNN)."
+authors = ["Santiago Gil Gallego"]
+readme = "README.md"
+packages = [{include = "01_eda"}, {include = "02_preprocessing"}, {include = "03_models"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "^2.0.0"
+numpy = "^1.24.0"
+matplotlib = "^3.7.0"
+seaborn = "^0.12.0"
+scikit-learn = "^1.2.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
